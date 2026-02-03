@@ -1,21 +1,293 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perpustakaan -Home</title>
+    <!-- link cdn iconify -->
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <!-- link cdn swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!-- apex chart js -->
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <!-- link tailwind css -->
+    <link rel="stylesheet" href="/css/tailwind.css"/>
+</head>
+<body class="body-setting">
+    <nav class="navbar">
+        <div class="flex items-center justify-between w-full">
+            <button id="hamburger-menu" class="xl:hidden hamburger-menu" onclick="toggleSidebar()"><iconify-icon icon="bitcoin-icons:menu-filled"></iconify-icon></button>
+            <form class="form-search">
+                <div class="icon-and-input-search">
+                    <iconify-icon icon="material-symbols:search-rounded" class="icon-search"></iconify-icon>
+                    <input type="search" name="search" placeholder="Search" class="input-search">
+                </div>
+            </form>
 
-        <title>Tailwind quick start</title>
-        <meta
-            name="viewport"
-            content="width=device-width, initial-scale=1, shrink-to-fit=no"
-        />
-        <link rel="stylesheet" href="./css/tailwind.css" />
-    </head>
-    <body>
-        <div
-            class="min-h-screen flex lg:bg-red-400 flex-col items-center bg-gray-700 justify-center"
-        >
-            <h1 class="text-5xl text-white font-sans mb-2">Hello World!</h1>
-            <p class="text-white">Tailwind quick start</p>
+            <div class="flex items-center">
+                <button><iconify-icon icon="gravity-ui:bell-dot" class="button-notif-nav"></iconify-icon></button>
+                <div class="wrapper-info-user">
+                    <h3 class="text-name-user">Hana Putri</h3>
+                    <p class="text-role-user">Admin</p>
+                </div>
+                <img src="/images/img user.avif" alt="profile admin" class="img-user">
+            </div>
         </div>
-    </body>
+    </nav>
+
+    <main class="main">
+        <!-- top content -->
+        <section class="w-full swiper top-content-dashboard-slider">
+            <div class="swiper-wrapper">
+                <!-- slide 1 -->
+                <div class="swiper-slide">
+                    <div class="card-top-content">
+                        <div class="all-text-top-content">
+                            <h2 class="text-point-top-content">Total Visitors</h2>
+                            <h3 class="text-number-top-content">1170</h3>
+                        </div>
+                        <span class="icon-top-content">
+                            <iconify-icon icon="fluent:people-20-filled"></iconify-icon>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- slide 2 -->
+                <div class="swiper-slide">
+                    <div class="card-top-content">
+                        <div class="all-text-top-content">
+                            <h2 class="text-point-top-content">Books On Loan</h2>
+                            <h3 class="text-number-top-content">150</h3>
+                        </div>
+                        <span class="icon-top-content">
+                            <iconify-icon icon="flowbite:book-solid"></iconify-icon>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- slide 3 -->
+                <div class="swiper-slide">
+                    <div class="card-top-content">
+                        <div class="all-text-top-content">
+                            <h2 class="text-point-top-content">Overdue Books</h2>
+                            <h3 class="text-number-top-content">15</h3>
+                        </div>
+                        <span class="icon-top-content">
+                            <iconify-icon icon="bxs:book"></iconify-icon>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- slide 4 -->
+                <div class="swiper-slide">
+                    <div class="card-top-content">
+                        <div class="all-text-top-content">
+                            <h2 class="text-point-top-content">Book Genre</h2>
+                            <h3 class="text-number-top-content">20</h3>
+                        </div>
+                        <span class="icon-top-content">
+                            <iconify-icon icon="material-symbols:book-6"></iconify-icon>
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- section chart and popular book -->
+        <section class="chart-and-popular-book">
+            <!-- chart -->
+            <div class="card-chart" id="chart"></div>
+
+            <!-- card popular book -->
+            <div class="card-popular-book">
+                <div class="wrapper-title-button-book">
+                    <h2 class="title-card-popular-book">Top Choice</h2>
+                    <button class="button-view-all-book">View All</button>
+                </div>
+
+                <div class="all-popular-book">
+                    <!-- book 1 -->
+                    <div class="per-popular-book">
+                        <img src="images/popular book 1.avif" alt="popular book" class="img-popular-book">
+                        <div class="info-popular-book">
+                            <h3 class="title-popular-book">Dilan 1990</h3>
+                            <p class="writer-popular-book">By Pidi Baiq</p>
+                        </div>
+                    </div>
+
+                    <!-- book 2 -->
+                    <div class="per-popular-book">
+                        <img src="images/popular book 2.avif" alt="popular book" class="img-popular-book">
+                        <div class="info-popular-book">
+                            <h3 class="title-popular-book">Matahari</h3>
+                            <p class="writer-popular-book">By Tere Liye</p>
+                        </div>
+                    </div>
+
+                    <!-- book 3 -->
+                    <div class="per-popular-book">
+                        <img src="images/popular book 3.avif" alt="popular book" class="img-popular-book">
+                        <div class="info-popular-book">
+                            <h3 class="title-popular-book">Hujan</h3>
+                            <p class="writer-popular-book">By Tere Liye</p>
+                        </div>
+                    </div>
+
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- section some data in page home -->
+        <section class="lg:mt-[22px] mt-5 bg-primary lg:px-5 px-4 lg:py-8 py-6 w-full rounded-[5px]">
+            <h2 class="title-card-popular-book">Book Borrowing History</h2>
+            <div class="w-full overflow-x-auto lg:mt-[22px] mt-5">
+
+                <table class="min-w-[900px] md:w-full border-collapse">
+                    <thead class="bg-thirdary rounded-[5px] w-full">
+                        <th class="thead-cell-home rounded-tl-[3px] w-auto">Borrowing ID</th>
+                        <th class="w-auto thead-cell-home">Visitor ID</th>
+                        <th class="w-auto thead-cell-home">Book ID</th>
+                        <th class="w-auto thead-cell-home">Borrowing Date</th>
+                        <th class="w-auto thead-cell-home">Return Date</th>
+                        <th class="w-auto thead-cell-home">Return Status</th>
+                        <th class="thead-cell-home rounded-tr-[3px] w-auto">Late Return Fine</th>
+                    </thead>
+
+                    <tbody>
+                        <!-- data 1 -->
+                        <tr class="tr-table-home">
+                            <th class="w-auto tbody-cell-home">BB01</th>
+                            <th class="w-auto tbody-cell-home">VI01</th>
+                            <th class="w-auto tbody-cell-home">01</th>
+                            <th class="w-auto tbody-cell-home">20-04-2025</th>
+                            <th class="w-auto tbody-cell-home">24-04-2025</th>
+                            <th class="w-auto tbody-cell-home">Already returned</th>
+                            <th class="w-auto tbody-cell-home">$0</th>
+                        </tr>
+
+                        <!-- data 2 -->
+                        <tr class="tr-table-home">
+                            <th class="w-auto tbody-cell-home">BB02</th>
+                            <th class="w-auto tbody-cell-home">VI010</th>
+                            <th class="w-auto tbody-cell-home">02</th>
+                            <th class="w-auto tbody-cell-home">21-04-2025</th>
+                            <th class="w-auto tbody-cell-home">23-04-2025</th>
+                            <th class="w-auto tbody-cell-home">Not returned yet</th>
+                            <th class="w-auto tbody-cell-home">$$0,61</th>
+                        </tr>
+
+                        <!-- data 3 -->
+                        <tr class="tr-table-home">
+                            <th class="w-auto tbody-cell-home">BB03</th>
+                            <th class="w-auto tbody-cell-home">VI03</th>
+                            <th class="w-auto tbody-cell-home">05</th>
+                            <th class="w-auto tbody-cell-home">21-04-2025</th>
+                            <th class="w-auto tbody-cell-home">25-04-2025</th>
+                            <th class="w-auto tbody-cell-home">Not returned yet</th>
+                            <th class="w-auto tbody-cell-home">$$1,21</th>
+                        </tr>
+
+                        <!-- data 4 -->
+                        <tr class="tr-table-home">
+                            <th class="w-auto tbody-cell-home">BB04</th>
+                            <th class="w-auto tbody-cell-home">VI03</th>
+                            <th class="w-auto tbody-cell-home">09</th>
+                            <th class="w-auto tbody-cell-home">21-04-2025</th>
+                            <th class="w-auto tbody-cell-home">25-04-2025</th>
+                            <th class="w-auto tbody-cell-home">Not returned yet</th>
+                            <th class="w-auto tbody-cell-home">$$0,61</th>
+                        </tr>
+                        
+                    </tbody>
+
+                </table>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- overlay -->
+    <div id="overlay" onclick="toggleSidebar()" class="fixed inset-0 z-40 hidden bg-COL22/50"></div>
+    
+    <aside class="fixed transition-transform duration-300 transform -translate-x-full hide-scrollbar sidebar xl:translate-x-0" id="sidebar">
+        <img src="/images/logo perpustakaan.avif" alt="logo" class="logo-sidebar">
+        <div class="flex flex-col gap-4 mt-14">
+            <a href="index.html" class="main-menu-sidebar bg-accent_primary text-primary">
+                <iconify-icon icon="material-symbols:home-rounded" class="icon-menu-sidebar"></iconify-icon>
+                <h2 class="text-main-menu-sidebar">Dashboard</h2>
+            </a>
+
+            <!-- sub menu 1 -->
+            <div class="sub-menu-dropdown">
+                <div class="title-sub-menu group">
+                    <div class="flex items-center gap-3 group">
+                        <iconify-icon icon="icon-park-solid:people" class="icon-menu-sidebar-hover"></iconify-icon>
+                        <h2 class="text-title-sub-menu">Visitors</h2>
+                    </div>
+                    <iconify-icon icon="weui:arrow-outlined" class="-rotate-90 arrow-sub-menu"></iconify-icon>
+                </div>
+                <ul class="hidden sub-menu">
+                    <li class="per-sub-menu"><a href="#">Read-only</a></li>
+                    <li class="per-sub-menu"><a href="#">Borrowing Books</a></li>
+                </ul>
+            </div>
+
+            <!-- sub menu 2 -->
+            <div class="sub-menu-dropdown">
+                <a href="all-data-book.html" class="title-sub-menu group">
+                    <div class="flex items-center gap-3 group">
+                        <iconify-icon icon="fluent:book-24-filled" class="icon-menu-sidebar-hover"></iconify-icon>
+                        <h2 class="text-title-sub-menu">Books</h2>
+                    </div>
+                    <iconify-icon icon="weui:arrow-outlined" class="-rotate-90 arrow-sub-menu"></iconify-icon>
+                </a>
+                <ul class="hidden sub-menu">
+                    <li class="per-sub-menu"><a href="#">Books on loan</a></li>
+                    <li class="per-sub-menu"><a href="#">Books are delayed</a></li>
+                </ul>
+            </div>
+
+            <!-- sub menu 3 -->
+            <a href="" class="menu-logout-sidebar group">
+                <iconify-icon icon="material-symbols-light:id-card" class="icon-menu-sidebar-hover"></iconify-icon>
+                <h2 class="text-logout-sidebar">Visitor Accounts</h2>
+            </a>
+
+            <!-- sub menu 4 -->
+            <a href="" class="menu-logout-sidebar group">
+                <iconify-icon icon="bi:people-fill" class="icon-menu-sidebar-hover"></iconify-icon>
+                <h2 class="text-logout-sidebar">Library Staff</h2>
+            </a>
+
+            <!-- sub menu 5 -->
+            <a href="" class="menu-logout-sidebar group">
+                <iconify-icon icon="uiw:setting" class="icon-menu-sidebar-hover"></iconify-icon>
+                <h2 class="text-logout-sidebar">Setting</h2>
+            </a>
+
+            <a href="#" class="mt-12 menu-logout-sidebar group">
+                <iconify-icon icon="material-symbols-light:logout-rounded" class="icon-logout-sidebar"></iconify-icon>
+                <h2 class="text-logout-sidebar">Log Out</h2>
+            </a>
+        </div>
+
+    </aside>
+    
+
+    <!-- js dropdown menu side bar -->
+    <script src="/js/dropdown.js"></script>
+
+    <!-- js responsive sidebar -->
+    <script src="/js/responsive-sidebar.js"></script>
+
+    <!-- swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="/js/swiper.js"></script>
+
+    <!-- apex chart js -->
+    <script src="/apex-chart.js"></script>
+    <script src="/js/apex-chart.js"></script>
+</body>
 </html>

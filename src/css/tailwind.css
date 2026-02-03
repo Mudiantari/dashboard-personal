@@ -1,3 +1,436 @@
+/* link font poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+.body-setting {
+    @apply font-poppins bg-thirdary;
+}
+
+.margin {
+    @apply mx-8 md:mx-12 lg:mx-[100px] 2xl:mx-[100px] 3xl:mx-[10%] 4xl:mx-[18%];
+}
+
+
+
+
+/* sidebar */
+.sidebar{
+    @apply 2xl:w-[23vw] xl:w-[25vw] lg:w-[30vw] md:w-[50vw] w-[80vw] h-screen overflow-y-scroll left-0 top-0 xl:px-10 xl:py-12 px-8 py-10 bg-primary z-40;
+}
+
+.logo-sidebar{
+    @apply w-24 mx-auto 2xl:w-36 lg:w-32 md:w-28;
+}
+
+.main-menu-sidebar{
+    @apply flex py-2 px-3 items-center gap-3 w-full rounded-[5px] hover:opacity-90 transition-all duration-500;
+}
+
+.icon-menu-sidebar{
+    @apply text-xl lg:text-3xl md:text-2xl;
+}
+
+.icon-menu-sidebar-hover{
+    @apply text-xl lg:text-3xl md:text-2xl transition-all duration-500 icon-menu-sidebar text-accent_primary group-hover:text-primary;
+}
+
+.text-main-menu-sidebar{
+    @apply text-sm md:text-base transition-all font-medium duration-500;
+}
+
+.sub-menu-dropdown{
+    @apply flex flex-col gap-1;
+}
+
+.title-sub-menu{
+    @apply flex items-center px-3 py-2 w-full justify-between rounded-[5px] cursor-pointer text-secondary hover:bg-accent_primary hover:text-primary transition-all duration-500;
+}
+
+.title-sub-menu-active{
+    @apply flex items-center px-3 py-2 w-full justify-between rounded-[5px] cursor-pointer bg-accent_primary text-primary hover:opacity-90 transition-all duration-500;
+}
+
+.text-title-sub-menu{
+    @apply text-sm md:text-base font-medium text-secondary group-hover:text-primary transition-all duration-500;
+}
+
+.arrow-sub-menu{
+    @apply text-sm transition-all duration-500;
+}
+
+.sub-menu{
+    @apply flex-col gap-1 ml-7 px-6;
+}
+
+.per-sub-menu{
+    @apply py-[7px] text-secondary/50 font-medium md:text-base text-sm cursor-pointer hover:text-accent_primary transition-all duration-500;
+}
+
+.menu-logout-sidebar{
+    @apply flex py-2 px-3 items-center gap-3 w-full rounded-[5px] hover:opacity-90 transition-all duration-500 text-secondary hover:bg-accent_primary hover:text-primary;
+}
+
+.icon-logout-sidebar{
+    @apply text-xl transition-all duration-500 lg:text-3xl md:text-2xl;
+}
+
+.text-logout-sidebar{
+    @apply lg:text-base text-secondary group-hover:text-primary font-medium text-sm transition-all duration-500;
+}
+
+
+
+/* navbar */
+.navbar{
+    @apply mt-5 2xl:w-[calc(100vw-23vw)] 2xl:ml-[22vw] xl:w-[calc(100vw-25vw)] xl:ml-[24vw] w-full z-20 lg:px-12 px-6;
+}
+
+.hamburger-menu{
+    @apply transition-all duration-500 text-secondary hover:text-accent_primary lg:text-4xl text-3xl;
+}
+
+
+
+/* main */
+.main{
+    @apply 2xl:w-[calc(100vw-23vw)] 2xl:ml-[22vw] xl:w-[calc(100vw-25vw)] xl:ml-[24vw] w-full z-20 lg:px-12 px-6 lg:mt-[22px] mt-5;
+}
+
+.form-search{
+    @apply xl:w-[55%] md:w-[60%] w-auto;
+}
+
+.icon-and-input-search{
+    @apply w-full bg-primary rounded-[5px] p-[10px] flex items-center lg:gap-[10px] gap-2;
+}
+
+.icon-search{
+    @apply lg:text-3xl md:text-2xl text-xl text-secondary/70;
+}
+
+.input-search{
+    @apply lg:text-base text-sm text-secondary w-full focus:outline-none bg-primary
+}
+
+.button-notif-nav{
+    @apply text-secondary xl:text-[35px] lg:text-3xl md:text-[25px] text-xl lg:mr-10 md:mr-8 mr-3;
+}
+
+.wrapper-info-user{
+    @apply flex-col hidden mr-2 md:flex;
+}
+
+.text-name-user{
+    @apply text-sm text-secondary lg:text-base;
+}
+
+.text-role-user{
+    @apply text-sm text-secondary/50;
+}
+
+.img-user{
+    @apply lg:w-[50px] lg:h-[50px] w-[40px] h-[40px] rounded-full object-cover;
+}
+
+/* hide scrollbar overflow y sidebar */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+
+
+
+
+/* login register */
+.card-register-and-login{
+    @apply md:px-16 px-8 py-6 md:py-8 mx-auto my-6 bg-primary md:my-8 lg:px-20 2xl:w-[43%] xl:w-[46%] lg:w-[50%] md:w-[60%] w-[calc(100%-3rem)] rounded-[30px];
+}
+
+.logo-login-register{
+    @apply object-contain mx-auto w-36 h-36 lg:w-44 lg:h-44 md:w-40 md:h-40;
+}
+
+.title-card-login-and-register{
+    @apply mt-3 text-xl font-medium text-center text-secondary lg:text-2xl;
+}
+
+.form-inputan-login-register{
+    @apply flex flex-col w-full gap-5 mt-5;
+}
+
+.wrapper-all-inputan{
+    @apply flex flex-col gap-4;
+}
+
+.per-inputan{
+    @apply flex flex-col gap-1;
+}
+
+.text-label-inputan{
+    @apply text-sm font-medium text-secondary;
+}
+
+.inputan{
+    @apply w-full px-5 py-[10px] rounded-[5px] border border-secondary/10 outline-none text-sm text-secondary placeholder:text-secondary/50 focus:border-accent_primary;
+}
+
+.button-login-and-register{
+    @apply bg-accent_primary rounded-[10px] w-full py-4 md:text-base text-sm font-semibold text-secondary hover:opacity-90 transition-all duration-500;
+}
+
+.wrapper-or-login-with{
+    @apply flex w-full justify-center items-center lg:gap-[10px] gap-2;
+}
+
+.hr-login-register{
+    @apply w-[30%] border-secondary/40;
+}
+
+.text-or-login-with{
+    @apply text-sm font-medium text-secondary/40;
+}
+
+.all-button-social-media{
+    @apply flex items-center justify-center gap-4;
+}
+
+.button-social-media{
+    @apply flex items-center justify-center p-2 transition-all duration-500 border rounded-full bg-primary hover:bg-accent_primary/10 border-primary hover:border-accent_primary;
+}
+
+.img-social-media{
+    @apply md:w-8 md:h-8 w-7 h-7;
+}
+
+.wrapper-have-account{
+    @apply flex items-center justify-center gap-2;
+}
+
+.text-have-account{
+    @apply text-sm text-fourthary;
+}
+
+.link-sign-in-or-sign-out{
+    @apply text-sm font-semibold transition-all duration-500 text-fourthary hover:text-accent_primary;
+}
+
+.wrapper-remember-me{
+    @apply flex items-center gap-2;
+}
+
+.wrapper-remember-and-forget-pass{
+    @apply flex items-center justify-between;
+}
+
+.inputan-checkbox{
+    @apply border border-secondary/45;
+}
+
+.text-remember-me{
+    @apply text-sm text-secondary/50;
+}
+
+.text-forget-password{
+    @apply text-sm font-semibold transition-all duration-500 text-accent_primary hover:opacity-90;
+}
+
+
+
+
+/* main */
+.card-top-content{
+    @apply rounded-[5px] bg-primary p-5 flex items-end justify-between gap-3;
+}
+
+.all-text-top-content{
+    @apply flex flex-col gap-4;
+}
+
+.text-point-top-content{
+    @apply text-lg font-medium text-secondary lg:text-xl;
+}
+
+.text-number-top-content{
+    @apply text-2xl font-semibold text-secondary lg:text-3xl;
+}
+
+.icon-top-content{
+    @apply flex items-center justify-center p-2 text-2xl rounded-full w-11 h-11 bg-accent_primary text-primary lg:text-3xl;
+}
+
+
+
+
+/* section chart and popular book */
+.chart-and-popular-book{
+    @apply lg:mt-[22px] mt-5 w-full grid grid-cols-1 gap-5 md:grid-cols-12;
+}
+
+/* chart */
+.card-chart{
+    @apply col-span-1 md:col-span-8 bg-primary rounded-[5px] xl:px-[18px] px-4 xl:py-6 py-5;
+}
+
+.card-popular-book{
+    @apply w-full col-span-1 md:col-span-4 rounded-[5px] bg-primary lg:p-6 p-5;
+}
+
+.wrapper-title-button-book{
+    @apply flex items-center justify-between;
+}
+
+.title-card-popular-book{
+    @apply text-lg font-semibold text-secondary lg:text-xl;
+}
+
+.button-view-all-book{
+    @apply text-sm font-medium transition-all duration-500 lg:text-base text-secondary/50 hover:text-accent_primary;
+}
+
+.all-popular-book{
+    @apply flex flex-col gap-3 mt-4;
+}
+
+.per-popular-book{
+    @apply flex items-center gap-3;
+}
+
+.img-popular-book{
+    @apply h-20 w-[3.75rem] md:h-24 md:w-[4.75rem] 3xl:h-28 3xl:w-[5.75rem] rounded-[4px] object-cover;
+}
+
+.info-popular-book{
+    @apply flex flex-col gap-1;
+}
+
+.title-popular-book{
+    @apply text-sm font-medium text-secondary lg:text-base;
+}
+
+.writer-popular-book{
+    @apply text-sm font-medium text-secondary/50;
+}
+
+
+
+
+
+/* data in table */
+.thead-cell-home{
+    @apply px-5 py-3 text-left text-secondary font-semibold text-sm;
+}
+
+.tbody-cell-home{
+    @apply px-5 py-4 text-left font-normal text-secondary text-sm;
+}
+
+.tr-table-home{
+    @apply w-full;
+}
+
+.button-view-data{
+    @apply text-xl text-fourthary hover:text-opacity-80 transition-all duration-500
+}
+
+.button-edit-data{
+    @apply text-xl text-col_edit hover:text-opacity-80 transition-all duration-500
+}
+
+.button-detele-data{
+    @apply text-xl text-col_delete hover:text-opacity-80 transition-all duration-500
+}
+
+.status-data-avaiable{
+    @apply rounded-[5px] px-2 py-1 text-xs text-primary bg-col_edit;
+}
+
+.status-data-in-use{
+    @apply rounded-[5px] px-2 py-1 text-xs text-primary bg-col_delete;
+}
+
+.button-create-new-data{
+    @apply bg-accent_primary rounded-[5px] px-3 py-2 flex items-center justify-center gap-2 text-primary font-semibold lg:text-base text-sm hover:opacity-90 transition-all duration-500;
+}
+
+.icon-plus-create-data{
+    @apply text-xl lg:text-2xl;
+}
+
+.wrapper-research-and-filter{
+    @apply flex flex-col md:items-center justify-between gap-4 md:flex-row;
+}
+
+.form-search-data-book{
+    @apply xl:w-[30%] md:w-[35%] w-full;
+}
+
+.div-input-search-data-book{
+    @apply w-full bg-thirdary rounded-[20px] p-[10px] flex items-center gap-2;
+}
+
+.icon-search-data-book{
+    @apply text-base text-secondary;
+}
+
+.inputan-search-data-book{
+    @apply w-full text-sm text-secondary bg-thirdary focus:outline-none;
+}
+
+.select-filter-data-book{
+    @apply w-32 px-3 py-2 text-sm outline-none text-secondary;
+}
+
+.button-filter-data-book{
+    @apply flex items-center w-32 gap-2 px-3 py-2 text-sm transition-all duration-500 text-secondary hover:opacity-90;
+}
+
+.icon-filter-data-book{
+    @apply text-xl;
+}
+
+
+
+
+
+/* CRUD data book */
+.title-crud-data{
+    @apply text-lg font-semibold lg:text-xl text-secondary;
+}
+
+.button-all-data{
+    @apply transition-all duration-500 text-secondary/50 hover:opacity-70;
+}
+
+.wrapper-all-inputan-crud{
+    @apply w-full mt-5 bg-primary rounded-[5px] p-5;
+}
+
+.form-crud{
+    @apply grid grid-cols-1 gap-5 md:grid-cols-2 lg:gap-6;
+}
+
+.per-inputan-crud{
+    @apply flex flex-col gap-[6px];
+}
+
+.label-per-inputan-crud{
+    @apply text-sm text-secondary;
+}
+
+.inputan-crud{
+    @apply w-full px-4 py-3 rounded-[5px] bg-thirdary outline-none text-sm text-secondary placeholder:text-secondary/50 focus:border-accent_primary;
+}
+
+.button-cancel-crud{
+    @apply rounded-[5px] w-fit lg:px-7 px-6 py-2 bg-primary border border-secondary text-sm text-secondary hover:bg-accent_primary/10 hover:border-accent_primary hover:text-accent_primary transition-all duration-500;
+}
+
+.button-add-crud{
+    @apply rounded-[5px] lg:px-7 px-6 py-2 bg-accent_primary text-primary text-sm hover:bg-opacity-90 transition-all duration-500;
+}
+
+.wrapper-button-cancel-and-add{
+    @apply flex items-center gap-3 lg:mt-8 mt-7;
+}

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perpustakaan -Component</title>
+    <!-- link cdn iconify -->
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <!-- link cdn swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!-- apex chart js -->
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <link rel="stylesheet" href="/css/tailwind.css"/>
+</head>
+<body class="body-setting">
+    <nav class="navbar">
+        <div class="flex items-center justify-between w-full">
+            <button id="hamburger-menu" class="xl:hidden hamburger-menu" onclick="toggleSidebar()"><iconify-icon icon="bitcoin-icons:menu-filled"></iconify-icon></button>
+            <form class="form-search">
+                <div class="icon-and-input-search">
+                    <iconify-icon icon="material-symbols:search-rounded" class="icon-search"></iconify-icon>
+                    <input type="search" name="search" placeholder="Search" class="input-search">
+                </div>
+            </form>
+
+            <div class="flex items-center">
+                <button><iconify-icon icon="gravity-ui:bell-dot" class="button-notif-nav"></iconify-icon></button>
+                <div class="wrapper-info-user">
+                    <h3 class="text-name-user">Hana Putri</h3>
+                    <p class="text-role-user">Admin</p>
+                </div>
+                <img src="/images/img user.avif" alt="profile admin" class="img-user">
+            </div>
+        </div>
+    </nav>
+
+    <main class="main">
+        <!-- section create new data book -->
+        <section class="">
+            <h1 class="title-crud-data"><a href="all-data-book.html" class="button-all-data">Books list</a> / Add</h1>
+
+            <div class="wrapper-all-inputan-crud">
+                <form action="" class="w-full">
+                    <div class="form-crud">
+                        <!-- inputan 1 -->
+                        <div class="per-inputan-crud md:col-span-2">
+                            <label for="book-name" class="label-per-inputan-crud">Book Name</label>
+                            <input type="text" placeholder="Enter book name" class="inputan-crud">
+                        </div>
+
+                        <!-- inputan 2 -->
+                        <div class="per-inputan-crud">
+                            <label for="book-name" class="label-per-inputan-crud">Writer</label>
+                            <input type="text" placeholder="Enter writer name" class="inputan-crud">
+                        </div>
+
+                        <!-- inputan 3 -->
+                        <div class="per-inputan-crud">
+                            <label for="book-name" class="label-per-inputan-crud">Publisher</label>
+                            <input type="text" placeholder="Enter publisher name" class="inputan-crud">
+                        </div>
+
+                        <!-- inputan 4 -->
+                        <div class="per-inputan-crud">
+                            <label for="book-name" class="label-per-inputan-crud">Total Books</label>
+                            <input type="text" placeholder="Enter total books" class="inputan-crud">
+                        </div>
+
+                        <!-- inputan 5 -->
+                        <div class="per-inputan-crud">
+                            <label for="book-name" class="label-per-inputan-crud">Book Genre</label>
+                            <input type="text" placeholder="Enter book genre" class="inputan-crud">
+                        </div>
+
+                        <!-- inputan 6 -->
+                        <div class="per-inputan-crud md:col-span-2">
+                            <label for="book-name" class="label-per-inputan-crud">Description Book</label>
+                            <textarea type="text" placeholder="Enter description Book" class="inputan-crud"></textarea>
+                        </div>
+                    </div>
+                    <!-- button cancel and add -->
+                    <div class="wrapper-button-cancel-and-add">
+                        <a href="all-data-book.html" class="button-cancel-crud">Cancel</a>
+                        <button class="button-add-crud">Add</button>
+                    </div>
+                    
+
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- overlay -->
+    <div id="overlay" onclick="toggleSidebar()" class="fixed inset-0 z-40 hidden bg-COL22/50"></div>
+    
+    <aside class="fixed transition-transform duration-300 transform -translate-x-full hide-scrollbar sidebar xl:translate-x-0" id="sidebar">
+        <img src="/images/logo perpustakaan.avif" alt="logo" class="logo-sidebar">
+        <div class="flex flex-col gap-4 mt-14">
+            <a href="" class="menu-logout-sidebar group">
+                <iconify-icon icon="material-symbols:home-rounded" class="icon-menu-sidebar-hover"></iconify-icon>
+                <h2 class="text-logout-sidebarr">Dashboard</h2>
+            </a>
+
+            <!-- sub menu 1 -->
+            <div class="sub-menu-dropdown">
+                <div class="title-sub-menu group">
+                    <div class="flex items-center gap-3 group">
+                        <iconify-icon icon="icon-park-solid:people" class="icon-menu-sidebar-hover"></iconify-icon>
+                        <h2 class="text-title-sub-menu">Visitors</h2>
+                    </div>
+                    <iconify-icon icon="weui:arrow-outlined" class="-rotate-90 text-accent_primary/50 group-hover:text-primary arrow-sub-menu"></iconify-icon>
+                </div>
+                <ul class="hidden sub-menu">
+                    <li class="per-sub-menu"><a href="#">Read-only</a></li>
+                    <li class="per-sub-menu"><a href="#">Borrowing Books</a></li>
+                </ul>
+            </div>
+
+            <!-- sub menu 2 -->
+            <div class="sub-menu-dropdown">
+                <div class="title-sub-menu bg-accent_primary text-primary hover:opacity-90 transition-all duration-500 !important">
+                    <div class="flex items-center gap-3">
+                        <iconify-icon icon="fluent:book-24-filled" class="text-xl transition-all duration-500 lg:text-3xl md:text-2xl icon-menu-sidebar text-primary"></iconify-icon>
+                        <h2 class="text-sm font-medium transition-all duration-500 md:text-base text-primary">Books</h2>
+                    </div>
+                    <iconify-icon icon="weui:arrow-outlined" class="-rotate-90 arrow-sub-menu text-primary !important"></iconify-icon>
+                </div>
+                <ul class="hidden sub-menu">
+                    <li class="per-sub-menu"><a href="#">Books on loan</a></li>
+                    <li class="per-sub-menu"><a href="#">Books are delayed</a></li>
+                </ul>
+            </div>
+
+            <!-- sub menu 3 -->
+            <a href="" class="menu-logout-sidebar group">
+                <iconify-icon icon="material-symbols-light:id-card" class="icon-menu-sidebar-hover"></iconify-icon>
+                <h2 class="text-logout-sidebar">Visitor Accounts</h2>
+            </a>
+
+            <!-- sub menu 4 -->
+            <a href="" class="menu-logout-sidebar group">
+                <iconify-icon icon="bi:people-fill" class="icon-menu-sidebar-hover"></iconify-icon>
+                <h2 class="text-logout-sidebar">Library Staff</h2>
+            </a>
+
+            <!-- sub menu 5 -->
+            <a href="" class="menu-logout-sidebar group">
+                <iconify-icon icon="uiw:setting" class="icon-menu-sidebar-hover"></iconify-icon>
+                <h2 class="text-logout-sidebar">Setting</h2>
+            </a>
+
+            <a href="#" class="mt-12 menu-logout-sidebar group">
+                <iconify-icon icon="material-symbols-light:logout-rounded" class="icon-logout-sidebar"></iconify-icon>
+                <h2 class="text-logout-sidebar">Log Out</h2>
+            </a>
+        </div>
+
+    </aside>
+    
+
+    <!-- js dropdown menu side bar -->
+    <script src="/js/dropdown.js"></script>
+
+    <!-- js responsive sidebar -->
+    <script src="/js/responsive-sidebar.js"></script>
+
+    <!-- swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="/js/swiper.js"></script>
+
+    <!-- apex chart js -->
+    <script src="/apex-chart.js"></script>
+</body>
+</html>

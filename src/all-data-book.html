@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perpustakaan -Component</title>
+    <!-- link cdn iconify -->
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <!-- link cdn swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!-- apex chart js -->
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <link rel="stylesheet" href="/css/tailwind.css"/>
+</head>
+<body class="body-setting">
+    <nav class="navbar">
+        <div class="flex items-center justify-between w-full">
+            <button id="hamburger-menu" class="xl:hidden hamburger-menu" onclick="toggleSidebar()"><iconify-icon icon="bitcoin-icons:menu-filled"></iconify-icon></button>
+            <form class="form-search">
+                <div class="icon-and-input-search">
+                    <iconify-icon icon="material-symbols:search-rounded" class="icon-search"></iconify-icon>
+                    <input type="search" name="search" placeholder="Search" class="input-search">
+                </div>
+            </form>
+
+            <div class="flex items-center">
+                <button><iconify-icon icon="gravity-ui:bell-dot" class="button-notif-nav"></iconify-icon></button>
+                <div class="wrapper-info-user">
+                    <h3 class="text-name-user">Hana Putri</h3>
+                    <p class="text-role-user">Admin</p>
+                </div>
+                <img src="/images/img user.avif" alt="profile admin" class="img-user">
+            </div>
+        </div>
+    </nav>
+
+    <main class="main">
+        <!-- section all data book -->
+        <section class="mt-8 lg:mt-10">
+            <div class="flex items-center justify-between">
+                <h2 class="title-card-popular-book">Books</h2>
+                <a href="create-data-book.html" class="button-create-new-data">
+                    <iconify-icon icon="ic:outline-plus" class="icon-plus-create-data"></iconify-icon>
+                    Add New
+                </a>
+            </div>
+
+            <div class="mt-5 bg-primary lg:px-5 px-4 lg:py-8 py-6 w-full rounded-[5px]">
+                <div class="wrapper-research-and-filter">
+                    <form class="form-search-data-book">
+                        <div class="div-input-search-data-book">
+                            <iconify-icon icon="iconamoon:search-thin" class="icon-search-data-book"></iconify-icon>
+                            <input type="search" name="search" placeholder="Search..." class="inputan-search-data-book">
+                        </div>
+                    </form>
+
+                    <div class="flex items-center gap-4">
+                        <select name="" id="" class="select-filter-data-book">
+                            <option value="">This Month</option>
+                            <option value="">One Month Ago</option>
+                            <option value="">Two Month Ago</option>
+                            <option value="">Three Month Ago</option>
+                            <option value="">Four Month Ago</option>
+                            <option value="">Five Month Ago</option>
+                            <option value="">Six Month Ago</option>
+                            <option value="">Seven Month Ago</option>
+                            <option value="">Eight Month Ago</option>
+                            <option value="">Nine Month Ago</option>
+                            <option value="">Ten Month Ago</option>
+                            <option value="">Eleven Month Ago</option>
+                            <option value="">Twelve Month Ago</option>
+                        </select>
+
+                        <button class="button-filter-data-book">
+                            <iconify-icon icon="lets-icons:filter-big" class="icon-filter-data-book"></iconify-icon>
+                            Filters
+                        </button>
+                    </div>
+                </div>
+
+                <div class="w-full overflow-x-auto lg:mt-[22px] mt-5">
+
+                    <table class="min-w-[900px] md:w-full border-collapse">
+                        <thead class="bg-colf5">
+                            <th class="thead-cell-home rounded-tl-[3px] w-auto">Book ID</th>
+                            <th class="w-auto thead-cell-home">Book Name</th>
+                            <th class="w-auto thead-cell-home">Writer</th>
+                            <th class="w-auto thead-cell-home">Total Books</th>
+                            <th class="w-auto thead-cell-home">Available</th>
+                            <th class="w-auto thead-cell-home">Location</th>
+                            <th class="thead-cell-home rounded-tr-[3px] w-[150px]">Action</th>
+                        </thead>
+
+                        <tbody>
+                            <!-- data 1 -->
+                            <tr class="tr-table-home">
+                                <th class="w-auto tbody-cell-home">01</th>
+                                <th class="w-auto tbody-cell-home">Dear Nathan</th>
+                                <th class="w-auto tbody-cell-home">Erisca Febriani</th>
+                                <th class="w-auto tbody-cell-home">20</th>
+                                <th class="w-auto tbody-cell-home">10</th>
+                                <th class="w-auto tbody-cell-home">2nd Floor Shelf 2A</th>
+                                <th class="flex gap-4 items-start justify-start px-5 py-3 w-[150px]">
+                                    <a href="read-data-book.html" class="button-view-data">
+                                        <iconify-icon icon="mdi:eye"></iconify-icon>
+                                    </a>
+                                    <a href="update-data-book.html" class="button-edit-data">
+                                        <iconify-icon icon="system-uicons:create"></iconify-icon>
+                                    </a>
+                                    <button class="button-detele-data" data-id="button">
+                                        <iconify-icon icon="tabler:trash"></iconify-icon>
+                                    </button>
+                                </th>
+                            </tr>
+
+                            <!-- data 2 -->
+                            <tr class="tr-table-home">
+                                <th class="w-auto tbody-cell-home">02</th>
+                                <th class="w-auto tbody-cell-home">Mariposa</th>
+                                <th class="w-auto tbody-cell-home">Luluk HF</th>
+                                <th class="w-auto tbody-cell-home">18</th>
+                                <th class="w-auto tbody-cell-home">2</th>
+                                <th class="w-auto tbody-cell-home">2nd Floor Shelf 2B</th>
+                                <th class="flex gap-4 items-start justify-start px-5 py-3 w-[150px]">
+                                    <a href="read-data-book.html" class="button-view-data">
+                                        <iconify-icon icon="mdi:eye"></iconify-icon>
+                                    </a>
+                                    <a href="update-data-book.html" class="button-edit-data">
+                                        <iconify-icon icon="system-uicons:create"></iconify-icon>
+                                    </a>
+                                    <button class="button-detele-data" data-id="button">
+                                        <iconify-icon icon="tabler:trash"></iconify-icon>
+                                    </button>
+                                </th>
+                            </tr>
+
+                            <!-- data 3 -->
+                            <tr class="tr-table-home">
+                                <th class="w-auto tbody-cell-home">03</th>
+                                <th class="w-auto tbody-cell-home">Bad Boy's Girl</th>
+                                <th class="w-auto tbody-cell-home">Iheartprint</th>
+                                <th class="w-auto tbody-cell-home">15</th>
+                                <th class="w-auto tbody-cell-home">5</th>
+                                <th class="w-auto tbody-cell-home">2nd Floor Shelf 2A</th>
+                                <th class="flex gap-4 items-start justify-start px-5 py-3 w-[150px]">
+                                    <a href="read-data-book.html" class="button-view-data">
+                                        <iconify-icon icon="mdi:eye"></iconify-icon>
+                                    </a>
+                                    <a href="update-data-book.html" class="button-edit-data">
+                                        <iconify-icon icon="system-uicons:create"></iconify-icon>
+                                    </a>
+                                    <button class="button-detele-data" data-id="button">
+                                        <iconify-icon icon="tabler:trash"></iconify-icon>
+                                    </button>
+                                </th>
+                            </tr>
+
+                            <!-- data 4 -->
+                            <tr class="tr-table-home">
+                                <th class="w-auto tbody-cell-home">04</th>
+                                <th class="w-auto tbody-cell-home">Dilan 1990</th>
+                                <th class="w-auto tbody-cell-home">Pidi Baiq</th>
+                                <th class="w-auto tbody-cell-home">21</th>
+                                <th class="w-auto tbody-cell-home">2</th>
+                                <th class="w-auto tbody-cell-home">2nd Floor Shelf 2C</th>
+                                <th class="flex gap-4 items-start justify-start px-5 py-3 w-[150px]">
+                                    <a href="read-data-book.html" class="button-view-data">
+                                        <iconify-icon icon="mdi:eye"></iconify-icon>
+                                    </a>
+                                    <a href="update-data-book.html" class="button-edit-data">
+                                        <iconify-icon icon="system-uicons:create"></iconify-icon>
+                                    </a>
+                                    <button class="button-detele-data" data-id="button">
+                                        <iconify-icon icon="tabler:trash"></iconify-icon>
+                                    </button>
+                                </th>
+                            </tr>
+
+                            <!-- data 5 -->
+                            <tr class="tr-table-home">
+                                <th class="w-auto tbody-cell-home">05</th>
+                                <th class="w-auto tbody-cell-home">Dilan 1991</th>
+                                <th class="w-auto tbody-cell-home">Pidi Baiq</th>
+                                <th class="w-auto tbody-cell-home">25</th>
+                                <th class="w-auto tbody-cell-home">5</th>
+                                <th class="w-auto tbody-cell-home">2nd Floor Shelf 2C</th>
+                                <th class="flex gap-4 items-start justify-start px-5 py-3 w-[150px]">
+                                    <a href="read-data-book.html" class="button-view-data">
+                                        <iconify-icon icon="mdi:eye"></iconify-icon>
+                                    </a>
+                                    <a href="update-data-book.html" class="button-edit-data">
+                                        <iconify-icon icon="system-uicons:create"></iconify-icon>
+                                    </a>
+                                    <button class="button-detele-data" data-id="button">
+                                        <iconify-icon icon="tabler:trash"></iconify-icon>
+                                    </button>
+                                </th>
+                            </tr>
+
+                            <!-- data 6 -->
+                            <tr class="tr-table-home">
+                                <th class="w-auto tbody-cell-home">06</th>
+                                <th class="w-auto tbody-cell-home">Milea</th>
+                                <th class="w-auto tbody-cell-home">Pidi Baiq</th>
+                                <th class="w-auto tbody-cell-home">20</th>
+                                <th class="w-auto tbody-cell-home">18</th>
+                                <th class="w-auto tbody-cell-home">2nd Floor Shelf 2C</th>
+                                <th class="flex gap-4 items-start justify-start px-5 py-3 w-[150px]">
+                                    <a href="read-data-book.html" class="button-view-data">
+                                        <iconify-icon icon="mdi:eye"></iconify-icon>
+                                    </a>
+                                    <a href="update-data-book.html" class="button-edit-data">
+                                        <iconify-icon icon="system-uicons:create"></iconify-icon>
+                                    </a>
+                                    <button class="button-detele-data" data-id="button">
+                                        <iconify-icon icon="tabler:trash"></iconify-icon>
+                                    </button>
+                                </th>
+                            </tr>
+
+                            <!-- data 7 -->
+                            <tr class="tr-table-home">
+                                <th class="w-auto tbody-cell-home">07</th>
+                                <th class="w-auto tbody-cell-home">Galaksikejora</th>
+                                <th class="w-auto tbody-cell-home">Poppy Pertiwi</th>
+                                <th class="w-auto tbody-cell-home">10</th>
+                                <th class="w-auto tbody-cell-home">5</th>
+                                <th class="w-auto tbody-cell-home">1st Floor Shelf 2A</th>
+                                <th class="flex gap-4 items-start justify-start px-5 py-3 w-[150px]">
+                                    <a href="read-data-book.html" class="button-view-data">
+                                        <iconify-icon icon="mdi:eye"></iconify-icon>
+                                    </a>
+                                    <a href="update-data-book.html" class="button-edit-data">
+                                        <iconify-icon icon="system-uicons:create"></iconify-icon>
+                                    </a>
+                                    <button class="button-detele-data" data-id="button">
+                                        <iconify-icon icon="tabler:trash"></iconify-icon>
+                                    </button>
+                                </th>
+                            </tr>
+
+                            <!-- data 8 -->
+                            <tr class="tr-table-home">
+                                <th class="w-auto tbody-cell-home">08</th>
+                                <th class="w-auto tbody-cell-home">Arsen</th>
+                                <th class="w-auto tbody-cell-home">AksaraPena</th>
+                                <th class="w-auto tbody-cell-home">11</th>
+                                <th class="w-auto tbody-cell-home">3</th>
+                                <th class="w-auto tbody-cell-home">1st Floor Shelf 2B</th>
+                                <th class="flex gap-4 items-start justify-start px-5 py-3 w-[150px]">
+                                    <a href="read-data-book.html" class="button-view-data">
+                                        <iconify-icon icon="mdi:eye"></iconify-icon>
+                                    </a>
+                                    <a href="update-data-book.html" class="button-edit-data">
+                                        <iconify-icon icon="system-uicons:create"></iconify-icon>
+                                    </a>
+                                    <button class="button-detele-data" data-id="button">
+                                        <iconify-icon icon="tabler:trash"></iconify-icon>
+                                    </button>
+                                </th>
+                            </tr>
+
+                            <!-- data 9 -->
+                            <tr class="tr-table-home">
+                                <th class="w-auto tbody-cell-home">09</th>
+                                <th class="w-auto tbody-cell-home">Ketos</th>
+                                <th class="w-auto tbody-cell-home">Pit Sansi</th>
+                                <th class="w-auto tbody-cell-home">7</th>
+                                <th class="w-auto tbody-cell-home">6</th>
+                                <th class="w-auto tbody-cell-home">1st Floor Shelf 2B</th>
+                                <th class="flex gap-4 items-start justify-start px-5 py-3 w-[150px]">
+                                    <a href="read-data-book.html" class="button-view-data">
+                                        <iconify-icon icon="mdi:eye"></iconify-icon>
+                                    </a>
+                                    <a href="update-data-book.html" class="button-edit-data">
+                                        <iconify-icon icon="system-uicons:create"></iconify-icon>
+                                    </a>
+                                    <button class="button-detele-data" data-id="button">
+                                        <iconify-icon icon="tabler:trash"></iconify-icon>
+                                    </button>
+                                </th>
+                            </tr>
+
+                            <!-- data 10 -->
+                            <tr class="tr-table-home">
+                                <th class="w-auto tbody-cell-home">10</th>
+                                <th class="w-auto tbody-cell-home">Antares</th>
+                                <th class="w-auto tbody-cell-home">Rweinda</th>
+                                <th class="w-auto tbody-cell-home">10</th>
+                                <th class="w-auto tbody-cell-home">5</th>
+                                <th class="w-auto tbody-cell-home">1st Floor Shelf 2C</th>
+                                <th class="flex gap-4 items-start justify-start px-5 py-3 w-[150px]">
+                                    <a href="read-data-book.html" class="button-view-data">
+                                        <iconify-icon icon="mdi:eye"></iconify-icon>
+                                    </a>
+                                    <a href="update-data-book.html" class="button-edit-data">
+                                        <iconify-icon icon="system-uicons:create"></iconify-icon>
+                                    </a>
+                                    <button class="button-detele-data" data-id="button">
+                                        <iconify-icon icon="tabler:trash"></iconify-icon>
+                                    </button>
+                                </th>
+                            </tr>
+
+                            <!-- data 11 -->
+                            <tr class="tr-table-home">
+                                <th class="w-auto tbody-cell-home">11</th>
+                                <th class="w-auto tbody-cell-home">Bumi Series</th>
+                                <th class="w-auto tbody-cell-home">Tere Liye</th>
+                                <th class="w-auto tbody-cell-home">5</th>
+                                <th class="w-auto tbody-cell-home">1</th>
+                                <th class="w-auto tbody-cell-home">1st Floor Shelf 2A</th>
+                                <th class="flex gap-4 items-start justify-start px-5 py-3 w-[150px]">
+                                    <a href="read-data-book.html" class="button-view-data">
+                                        <iconify-icon icon="mdi:eye"></iconify-icon>
+                                    </a>
+                                    <a href="update-data-book.html" class="button-edit-data">
+                                        <iconify-icon icon="system-uicons:create"></iconify-icon>
+                                    </a>
+                                    <button class="button-detele-data" data-id="button">
+                                        <iconify-icon icon="tabler:trash"></iconify-icon>
+                                    </button>
+                                </th>
+                            </tr>
+                            
+                        </tbody>
+
+                    </table>
+
+                </div>
+                <div class="flex justify-end">
+                    <button class="flex items-center gap-2 px-3 py-2 text-base transition-all duration-500 lg:text-lg text-secondary hover:text-accent_primary">
+                        Next
+                        <iconify-icon icon="line-md:arrow-right"></iconify-icon>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- overlay -->
+    <div id="overlay" onclick="toggleSidebar()" class="fixed inset-0 z-40 hidden bg-COL22/50"></div>
+    
+    <aside class="fixed transition-transform duration-300 transform -translate-x-full hide-scrollbar sidebar xl:translate-x-0" id="sidebar">
+        <img src="/images/logo perpustakaan.avif" alt="logo" class="logo-sidebar">
+        <div class="flex flex-col gap-4 mt-14">
+            <a href="index.html" class="menu-logout-sidebar group">
+                <iconify-icon icon="material-symbols:home-rounded" class="icon-menu-sidebar-hover"></iconify-icon>
+                <h2 class="text-logout-sidebarr">Dashboard</h2>
+            </a>
+
+            <!-- sub menu 1 -->
+            <div class="sub-menu-dropdown">
+                <div class="title-sub-menu group">
+                    <div class="flex items-center gap-3 group">
+                        <iconify-icon icon="icon-park-solid:people" class="icon-menu-sidebar-hover"></iconify-icon>
+                        <h2 class="text-title-sub-menu">Visitors</h2>
+                    </div>
+                    <iconify-icon icon="weui:arrow-outlined" class="-rotate-90 text-accent_primary/50 group-hover:text-primary arrow-sub-menu"></iconify-icon>
+                </div>
+                <ul class="hidden sub-menu">
+                    <li class="per-sub-menu"><a href="#">Read-only</a></li>
+                    <li class="per-sub-menu"><a href="#">Borrowing Books</a></li>
+                </ul>
+            </div>
+
+            <!-- sub menu 2 -->
+            <div class="sub-menu-dropdown">
+                <div class="title-sub-menu bg-accent_primary text-primary hover:opacity-90 transition-all duration-500 !important">
+                    <div class="flex items-center gap-3">
+                        <iconify-icon icon="fluent:book-24-filled" class="text-xl transition-all duration-500 lg:text-3xl md:text-2xl icon-menu-sidebar text-primary"></iconify-icon>
+                        <h2 class="text-sm font-medium transition-all duration-500 md:text-base text-primary">Books</h2>
+                    </div>
+                    <iconify-icon icon="weui:arrow-outlined" class="-rotate-90 arrow-sub-menu text-primary !important"></iconify-icon>
+                </div>
+                <ul class="hidden sub-menu">
+                    <li class="per-sub-menu"><a href="#">Books on loan</a></li>
+                    <li class="per-sub-menu"><a href="#">Books are delayed</a></li>
+                </ul>
+            </div>
+
+            <!-- sub menu 3 -->
+            <a href="" class="menu-logout-sidebar group">
+                <iconify-icon icon="material-symbols-light:id-card" class="icon-menu-sidebar-hover"></iconify-icon>
+                <h2 class="text-logout-sidebar">Visitor Accounts</h2>
+            </a>
+
+            <!-- sub menu 4 -->
+            <a href="" class="menu-logout-sidebar group">
+                <iconify-icon icon="bi:people-fill" class="icon-menu-sidebar-hover"></iconify-icon>
+                <h2 class="text-logout-sidebar">Library Staff</h2>
+            </a>
+
+            <!-- sub menu 5 -->
+            <a href="" class="menu-logout-sidebar group">
+                <iconify-icon icon="uiw:setting" class="icon-menu-sidebar-hover"></iconify-icon>
+                <h2 class="text-logout-sidebar">Setting</h2>
+            </a>
+
+            <a href="#" class="mt-12 menu-logout-sidebar group">
+                <iconify-icon icon="material-symbols-light:logout-rounded" class="icon-logout-sidebar"></iconify-icon>
+                <h2 class="text-logout-sidebar">Log Out</h2>
+            </a>
+        </div>
+
+    </aside>
+    
+
+    <!-- js dropdown menu side bar -->
+    <script src="/js/dropdown.js"></script>
+
+    <!-- js responsive sidebar -->
+    <script src="/js/responsive-sidebar.js"></script>
+
+    <!-- swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="/js/swiper.js"></script>
+
+    <!-- apex chart js -->
+    <script src="/apex-chart.js"></script>
+</body>
+</html>
