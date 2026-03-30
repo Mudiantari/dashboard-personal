@@ -338,12 +338,25 @@
         </section>
     </main>
 
-    <!-- overlay -->
+    <!-- pop up delete data -->
+    <div id="popUpDelete" class="hidden overlay-pop-up-delete">
+        <div class="card-pop-up-delete">
+            <iconify-icon icon="pepicons-pop:trash" class="icon-pop-up-delete"></iconify-icon>
+            <h2 class="text-title-pop-up-detele">Delete Book</h2>
+            <p class="text-desc-pop-up-delete">Are you sure to delete this book data?</p>
+            <div class="wrapper-button-cancel-and-add">
+                <a href="all-data-book.html" class="button-cancel-crud">Cancel</a>
+                <button class="button-add-crud">Delete</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- overlay sidebar -->
     <div id="overlay" onclick="toggleSidebar()" class="fixed inset-0 z-40 hidden bg-COL22/50"></div>
     
     <aside class="fixed transition-transform duration-300 transform -translate-x-full hide-scrollbar sidebar xl:translate-x-0" id="sidebar">
         <img src="/images/logo perpustakaan.avif" alt="logo" class="logo-sidebar">
-        <div class="flex flex-col gap-4 mt-14">
+        <div class="flex flex-col gap-5 3xl:gap-6 mt-14">
             <a href="index.html" class="menu-logout-sidebar group">
                 <iconify-icon icon="material-symbols:home-rounded" class="icon-menu-sidebar-hover"></iconify-icon>
                 <h2 class="text-logout-sidebarr">Dashboard</h2>
@@ -417,6 +430,9 @@
     <script src="/js/swiper.js"></script>
 
     <!-- apex chart js -->
-    <script src="/apex-chart.js"></script>
+    <script src="/js/apex-chart.js"></script>
+
+    <!-- js pop up delete data -->
+    <script src="/js/pop-up-delete.js"></script>
 </body>
 </html>

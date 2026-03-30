@@ -17,7 +17,7 @@
 
 /* sidebar */
 .sidebar{
-    @apply 2xl:w-[23vw] xl:w-[25vw] lg:w-[30vw] md:w-[50vw] w-[80vw] h-screen overflow-y-scroll left-0 top-0 xl:px-10 xl:py-12 px-8 py-10 bg-primary z-40;
+    @apply 3xl:w-[20vw] 2xl:w-[23vw] xl:w-[25vw] lg:w-[30vw] md:w-[50vw] w-[80vw] h-screen overflow-y-scroll left-0 top-0 xl:px-10 xl:py-12 px-8 py-10 bg-primary z-40;
 }
 
 .logo-sidebar{
@@ -84,7 +84,7 @@
 
 /* navbar */
 .navbar{
-    @apply mt-5 2xl:w-[calc(100vw-23vw)] 2xl:ml-[22vw] xl:w-[calc(100vw-25vw)] xl:ml-[24vw] w-full z-20 lg:px-12 px-6;
+    @apply mt-5 3xl:w-[calc(100vw-20vw)] 3xl:ml-[19vw] 2xl:w-[calc(100vw-23vw)] 2xl:ml-[22vw] xl:w-[calc(100vw-25vw)] xl:ml-[24vw] w-full z-20 lg:px-12 3xl:px-14 4xl:px-16 px-6;
 }
 
 .hamburger-menu{
@@ -95,7 +95,7 @@
 
 /* main */
 .main{
-    @apply 2xl:w-[calc(100vw-23vw)] 2xl:ml-[22vw] xl:w-[calc(100vw-25vw)] xl:ml-[24vw] w-full z-20 lg:px-12 px-6 lg:mt-[22px] mt-5;
+    @apply 3xl:w-[calc(100vw-20vw)] 3xl:ml-[19vw] 2xl:w-[calc(100vw-23vw)] 2xl:ml-[22vw] xl:w-[calc(100vw-25vw)] xl:ml-[24vw] w-full z-20 lg:px-12 3xl:px-14 4xl:px-16 px-6 lg:mt-[22px] 3xl:mt-8 mt-5;
 }
 
 .form-search{
@@ -145,7 +145,7 @@
 
 /* login register */
 .card-register-and-login{
-    @apply md:px-16 px-8 py-6 md:py-8 mx-auto my-6 bg-primary md:my-8 lg:px-20 2xl:w-[43%] xl:w-[46%] lg:w-[50%] md:w-[60%] w-[calc(100%-3rem)] rounded-[30px];
+    @apply md:px-16 px-8 py-6 md:py-8 mx-auto h-full 3xl:mt-12 my-6 bg-primary md:my-8 lg:px-20 3xl:w-[35%] 4xl:w-[30%] 5xl:w-[25%] 2xl:w-[43%] xl:w-[46%] lg:w-[50%] md:w-[60%] w-[calc(100%-3rem)] rounded-[30px];
 }
 
 .logo-login-register{
@@ -177,7 +177,7 @@
 }
 
 .button-login-and-register{
-    @apply bg-accent_primary rounded-[10px] w-full py-4 md:text-base text-sm font-semibold text-secondary hover:opacity-90 transition-all duration-500;
+    @apply bg-accent_primary rounded-[10px] w-full py-4 md:text-base text-sm font-semibold text-primary hover:opacity-90 transition-all duration-500;
 }
 
 .wrapper-or-login-with{
@@ -257,7 +257,7 @@
 }
 
 .icon-top-content{
-    @apply flex items-center justify-center p-2 text-2xl rounded-full w-11 h-11 bg-accent_primary text-primary lg:text-3xl;
+    @apply flex items-center justify-center p-2 rounded-full w-11 h-11 bg-accent_primary text-primary text-3xl;
 }
 
 
@@ -282,7 +282,7 @@
 }
 
 .title-card-popular-book{
-    @apply text-lg font-semibold text-secondary lg:text-xl;
+    @apply text-lg font-semibold text-secondary lg:text-xl 3xl:text-2xl;
 }
 
 .button-view-all-book{
@@ -319,7 +319,7 @@
 
 /* data in table */
 .thead-cell-home{
-    @apply px-5 py-3 text-left text-secondary font-semibold text-sm;
+    @apply px-5 py-5 text-left text-secondary font-semibold text-sm;
 }
 
 .tbody-cell-home{
@@ -404,7 +404,7 @@
 }
 
 .wrapper-all-inputan-crud{
-    @apply w-full mt-5 bg-primary rounded-[5px] p-5;
+    @apply w-full mt-5 bg-primary rounded-[5px] 3xl:p-6 p-5;
 }
 
 .form-crud{
@@ -423,6 +423,10 @@
     @apply w-full px-4 py-3 rounded-[5px] bg-thirdary outline-none text-sm text-secondary placeholder:text-secondary/50 focus:border-accent_primary;
 }
 
+.select-option{
+    @apply w-full placeholder:text-secondary/50 placeholder:text-sm text-sm text-secondary bg-thirdary rounded-[5px] px-4 py-3 outline-none focus:border-accent_primary transition-all duration-500;
+}
+
 .button-cancel-crud{
     @apply rounded-[5px] w-fit lg:px-7 px-6 py-2 bg-primary border border-secondary text-sm text-secondary hover:bg-accent_primary/10 hover:border-accent_primary hover:text-accent_primary transition-all duration-500;
 }
@@ -433,4 +437,27 @@
 
 .wrapper-button-cancel-and-add{
     @apply flex items-center gap-3 lg:mt-8 mt-7;
+}
+
+
+
+/* pop up delete */
+.overlay-pop-up-delete{
+    @apply fixed inset-0 z-50 items-center justify-center bg-secondary/50;
+}
+
+.card-pop-up-delete{
+    @apply lg:w-[30%] md:w-[40%] inset-0 m-auto 3xl:top-[35vh] lg:top-[30vh] top-[33vh] relative w-[70%] rounded-[25px] bg-primary lg:py-6 py-5 lg:px-8 px-6 flex flex-col justify-center items-center text-center;
+}
+
+.icon-pop-up-delete{
+    @apply 3xl:text-7xl lg:text-6xl md:text-5xl text-4xl text-accent_primary;
+}
+
+.text-title-pop-up-detele{
+    @apply mt-5 font-semibold text-secondary lg:text-xl text-lg;
+}
+
+.text-desc-pop-up-delete{
+    @apply text-secondary text-sm font-medium mt-3;
 }
